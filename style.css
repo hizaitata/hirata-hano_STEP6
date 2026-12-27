@@ -1,0 +1,42 @@
+/* Contact Form Styles */
+
+/* c）テーブルの枠線の太さは3px（画像を再現するため、隙間を空けて立体的な二重線にします） */
+.form-table {
+    border-collapse: separate;  /* 💡 枠線を1本にまとめず、隙間を空けて画像通りにします */
+    border-spacing: 2px;        /* 枠線同士の隙間の幅 */
+    border: 3px double #333;    /* 3pxの太さの二重線 */
+    background-color: #fff;
+    margin-top: 20px;
+}
+
+/* テーブル内の各マス目（セル）の枠線 */
+.form-table th,
+.form-table td {
+    border: 2px inset #999;     /* 💡 画像のような凹凸のある立体的なグレーの枠線 */
+    padding: 8px;
+    vertical-align: middle;
+}
+
+/* 項目名（左側）の文字を左寄せにする */
+.form-table th {
+    text-align: left;
+    padding-left: 10px;
+    background-color: #fff;     /* 画像通り背景は白 */
+    width: 150px;
+    font-weight: bold;
+}
+
+/* d）お名前、会社名、メールアドレス、年齢の横幅を「半角40文字分」にする */
+.form-table .input-text-box {
+    width: 40ch;
+    box-sizing: border-box;
+    border: 1px solid #767676;  /* 入力ボックス自体の枠線 */
+}
+
+/* e）テキストエリアの横幅も綺麗に揃える */
+.form-table .input-textarea {
+    width: 40ch;
+    box-sizing: border-box;
+    resize: vertical;
+    border: 1px solid #767676;
+}
