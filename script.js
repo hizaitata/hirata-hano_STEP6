@@ -18,7 +18,7 @@ form?.addEventListener('submit', function (e) {
   // 2. すべて入力されている場合：各入力値を取得して確認メッセージを作成
   const name = document.getElementById('name')?.value.trim();
   const email = document.getElementById('email')?.value.trim();
-  const companyname = document.getElementById('campanyname')?.value.trim();
+  const companyname = document.getElementById('companyname')?.value.trim();
   const age = document.getElementById('age')?.value.trim();
   const message = document.getElementById('message')?.value.trim();
 
@@ -26,7 +26,7 @@ form?.addEventListener('submit', function (e) {
     `以下の内容で送信してもよろしいですか？\n\n` +
     `・お名前: ${name}\n` +
     `・メールアドレス: ${email}\n` +
-    `・会社名: ${company}\n` +
+    `・会社名: ${companyname}\n` +
     `・年齢: ${age}\n` +
     `・お問い合わせ内容:\n${message}`;
 
