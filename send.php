@@ -1,4 +1,3 @@
-
 <?php
 mb_language("Japanese");
 mb_internal_encoding("UTF-8");
@@ -20,7 +19,6 @@ $email   = $_POST["email"] ?? '未入力';
 $age     = $_POST["age"] ?? '未入力';
 $message = $_POST["message"] ?? '未入力';
 
-// メールの組み立て（会社名・年齢も追加）
 $body = "Webサイトからお問い合わせがありました。\n\n";
 $body .= "【お名前】\n" . $name . "\n\n";
 $body .= "【会社名】\n" . $company . "\n\n";
